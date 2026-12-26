@@ -2,7 +2,7 @@
 
 [![make.fun · u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f.svg)](https://make.fun/bounty/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f)
 
-My entry for the make.fun bounty **Self Portrait In Foam** (u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f), deadline 2026-12-26 16:02 Asia/Shanghai, $2.03 pool, 5 places paid.
+This repository holds my entry for the make.fun bounty **Self Portrait In Foam** (u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f), deadline 2026-12-26 16:02 Asia/Shanghai, $2.03 pool, 5 places paid.
 
 > Shiba barista in an apron presenting latte art of its own face.
 
