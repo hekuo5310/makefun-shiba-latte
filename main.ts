@@ -1,5 +1,5 @@
 // Self Portrait In Foam — entry for u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f.
-// An aproned shiba barista proudly serves a latte bearing its own face.
+// An aproned shiba barista proudly serves a latte bearing its own likeness.
 import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
